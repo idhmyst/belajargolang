@@ -2,7 +2,7 @@ package main
 
 import "fmt"
 
-func main() {
+func main1() {
 
 		var i8 int8 = 18
 	var i16 int16 = 16384
